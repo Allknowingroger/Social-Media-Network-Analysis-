@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Network Analysis & SOCMINT Simulator",
+  "description": "An interactive Social Media Intelligence (SOCMINT) and Social Network Analysis (SNA) platform featuring a physics-driven graph simulator, centralities calculation, bot detection, Gemini-powered linguistic attribution analysis, and case study walk-throughs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
